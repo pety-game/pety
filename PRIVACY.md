@@ -9,7 +9,7 @@
 <div dir="rtl">
 
 **מדיניות פרטיות – Pety**
-עודכן: 22.12.2026
+עודכן: 25.12.2026
 
 Pety הוא משחק חיות מחמד לשולחן העבודה. רוב המשחק רץ על המחשב שלך בלבד.
 
@@ -17,7 +17,7 @@ Pety הוא משחק חיות מחמד לשולחן העבודה. רוב המש�
 האוסף, ההגדרות, שמות החברים והקודים שלהם, ויומן תקלות של המשחק. כל זה נשמר בתיקיית הנתונים של המשחק ולא נשלח אלינו.
 
 **החלון שמולך**
-המשחק לא קורא איזו תוכנה פתוחה אצלך ולא מה כתוב בכותרת של חלון. רק כשמבקשים מהתוכי את הטריק "עוף לחלון הפעיל", או מהעיט את "נוחת על חלון", המשחק בודק באותו רגע איפה החלון שבחזית ומה הגודל שלו, כדי שהחיה תנחת עליו, ומה סוג החלון מבחינה טכנית, כדי לדלג על שולחן העבודה ושורת המשימות. שום דבר מזה לא נשמר ולא נשלח. ב־Mac גם זה לא קורה.
+המשחק לא קורא איזו תוכנה פתוחה אצלך ולא מה כתוב בכותרת של חלון. רק כשמבקשים מהתוכי את הטריק "עוף לחלון הפעיל", או מהעיט את "נוחת על חלון", המשחק בודק באותו רגע איפה החלון שבחזית ומה הגודל שלו, כדי שהחיה תנחת עליו, ומה סוג החלון מבחינה טכנית, כדי לדלג על שולחן העבודה ושורת המשימות. גם כשמתנה מחכה על המסך, המשחק בודק באותה דרך רק אם החלון שבחזית תופס את כל המסך (סרט או משחק), כדי לא להפריע. שום דבר מזה לא נשמר ולא נשלח. ב־Mac גם זה לא קורה.
 המשחק בודק גם כמה זמן לא נגעו בעכבר ובמקלדת, כדי שחיה שבאה לביקור תחכה לך. גם זה לא נשמר ולא נשלח.
 
 **מה עובר דרך השרת של Pety**
@@ -29,7 +29,7 @@ Pety הוא משחק חיות מחמד לשולחן העבודה. רוב המש�
 - **הודעות לחבר שלא מחובר.** הן נשמרות במעטפה מוצפנת מקצה לקצה שהשרת לא יכול לקרוא, עד 7 ימים, ונמחקות ברגע שהן נמסרות.
 - **דיווחים ששלחת על שחקן**: המזהה שלו, הכינוי שלו והסיבה, כדי שנוכל לטפל בהם. ברשימה שאנחנו עוברים עליה לא כתוב מי דיווח; הדיווח עצמו נשמר גם בשורה הפרטית של מי ששלח אותו.
 - **פניות אלינו.** מה שכותבים ב"לכתוב ל-Pety" נשמר עם מזהה השחקן, הכינוי, נושא הפנייה, גרסת המשחק והזמן. **את זה אנחנו קוראים**, בניגוד להודעות לחברים, אז לא כותבים שם טלפון, כתובת או בית ספר. פנייה נמחקת אחרי שטיפלנו בה, ולכל המאוחר אחרי 90 ימים.
-- **מתנות והודעות מאיתנו.** מתנה מחכה בשרת עד שהמשחק מקבל אותה או עד שהזמן שלה נגמר. ברשימת המתנות ששלחנו כתוב למי (מזהה), מה, מתי ואם התקבלה, והיא נשמרת עד 90 ימים אחרי שהזמן של המתנה נגמר. במתנה לכולם נספר רק כמה קיבלו; אצל כל שחקן נשמר שהוא כבר קיבל אותה.
+- **מתנות והודעות מאיתנו.** מתנה מחכה בשרת עד שפותחים אותה במשחק או עד שהזמן שלה נגמר. ברשימת המתנות ששלחנו כתוב למי (מזהה), מה, מתי ואם נפתחה, והיא נשמרת עד 90 ימים אחרי שהזמן של המתנה נגמר. במתנה לכולם נספר רק כמה פתחו; אצל כל שחקן נשמר שהוא כבר פתח אותה.
 - **חסימה.** מי שעובר על הכללים יכול להיחסם. נשמרים המזהה, הכינוי, הסיבה, התאריך ועד מתי, עד שהחסימה מוסרת או נגמרת. גם אחרי בקשת מחיקה נשארים המזהה, הסיבה ועד מתי, כדי שהחסימה תמשיך לעבוד.
 - **סיכומים בלבד.** השרת סופר כמה שחקנים מחוברים עכשיו, כמה שיחקו ביום, בשבוע ובחודש, כמה חדשים, כמה קרבות וכמה מתנות. הוא סופר גם כמה תקלות היו, לפי סוג (מרשימה קבועה), גרסה ו־Windows או Mac. בסיכומים אין מזהים, כינויים או כתובות, ואי אפשר לדעת מהם מי שיחק. כדי שאף אחד לא ייספר פעמיים, בשורה הפרטית של כל שחקן בשרת כתובים היום, השבוע והחודש האחרונים שבהם הוא נספר.
 - **מונים יומיים** שמגבילים את הקצב (למשל של בקשות חברות, חיפושים ופניות אלינו), כדי למנוע הצפה.
@@ -68,7 +68,7 @@ Pety is a desktop pet game. Most of it runs only on your computer.
 Your collection, settings, your friends' names and codes, and the game's log. All of this stays in the game's own data folder and is not sent to us.
 
 **The window in front of you**
-The game doesn't read which program you have open or the title of any window. Only when you ask the parrot for the trick "Fly to the open window" or the eagle for "Land on a window", it checks at that moment where the window in front is and how big it is, so the pet can land on it, and the window's technical type, to skip the desktop and the taskbar. None of this is kept or sent. On a Mac even this doesn't happen.
+The game doesn't read which program you have open or the title of any window. Only when you ask the parrot for the trick "Fly to the open window" or the eagle for "Land on a window", it checks at that moment where the window in front is and how big it is, so the pet can land on it, and the window's technical type, to skip the desktop and the taskbar. Also, while a gift is waiting on the screen, it checks in the same way only whether the window in front fills the whole screen (a film or a game), so as not to disturb. None of this is kept or sent. On a Mac even this doesn't happen.
 The game also checks how long the mouse and keyboard have been idle, so that a visiting animal waits for you. That isn't kept or sent either.
 
 **What goes through Pety's server**
@@ -80,7 +80,7 @@ The game connects to the server only after you pick a name for friends (on the f
 - **Messages for a friend who is offline.** They are kept as end-to-end encrypted envelopes the server cannot read, for up to 7 days, and deleted as soon as they are delivered.
 - **Reports you send about a player**: their id, their nickname and the reason, so they can be reviewed. The list we go through doesn't say who reported; the report itself is also kept in the private record of whoever sent it.
 - **What you write to us.** What you send with "Write to Pety" is kept with your player id, nickname, the subject, the game's version and the time. **We do read this**, unlike messages to friends, so don't write a phone number, address or school there. It is deleted once it has been dealt with, and after 90 days at the latest.
-- **Gifts and messages from us.** A gift waits on the server until the game receives it or its time ends. Our list of sent gifts says to whom (an id), what, when and whether it was received, and is kept for up to 90 days after the gift's time ends. For a gift to everyone only the number of players who received it is counted; each player's own record notes that they already have it.
+- **Gifts and messages from us.** A gift waits on the server until the player opens it or its time ends. Our list of sent gifts says to whom (an id), what, when and whether it was opened, and is kept for up to 90 days after the gift's time ends. For a gift to everyone only the number of players who opened it is counted; each player's own record notes that they already opened it.
 - **Blocks.** A player who breaks the rules can be blocked. We keep the id, nickname, reason, date and end date until the block is lifted or ends. After a deletion request the id, reason and end date stay too, so that the block keeps working.
 - **Totals only.** The server counts how many players are connected now, how many played today, this week and this month, how many are new, and how many fights and gifts there were. It also counts problems by kind (from a fixed list), version and Windows or Mac. The totals hold no ids, nicknames or addresses, and nobody can tell from them who played. So that nobody is counted twice, each player's own record on the server notes the last day, week and month they were counted in.
 - **Daily counters** that limit how fast friend requests, searches and messages to us can be sent, to prevent flooding.
