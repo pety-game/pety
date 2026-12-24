@@ -41,8 +41,12 @@ Pety מתעדכן לבד: כשיוצאת גרסה חדשה הוא מוריד א�
   - חיפוש לפי שם ומספר: המתג "אפשר למצוא אותי לפי שם ומספר" כבוי עד שמדליקים אותו (המשחק ממליץ להדליק, כדי שחברים מרשתות אחרות ימצאו אותך). רק כשהוא דולק נשמרים ברשימת החיפוש הכינוי וארבע הספרות (#), מזהה השחקן והמפתחות הציבוריים, הכרטיס (כינוי, חיה, זהב או לא) והזמן. רק מי שמקליד בדיוק את הכינוי והספרות מוצא, והוא יכול רק לשלוח בקשת חברות. אפשר לכבות בכל רגע, וזה מוחק את הרשומה; רשומה שלא רועננה 30 ימים נמחקת. גם בחירה ב"אף אחד" מוחקת אותה;
   - הודעות לחבר שלא מחובר: מוצפנות מקצה לקצה, נשמרות עד 7 ימים ונמחקות כשהן נמסרות;
   - "קרובים אליי": כתובת ה־IP הופכת לערך שאי אפשר לשחזר ממנו את הכתובת, ונשמרת בזיכרון בלבד;
-  - חדרי קרב בין חברים, ודיווחים ששלחת על שחקן (המזהה שלו והסיבה).
-- **אין** פרסומות, אין כלי מדידה (analytics), אין חשבון עם סיסמה, ולא נאספים מייל, שם אמיתי או מיקום.
+  - חדרי קרב בין חברים, ודיווחים ששלחת על שחקן (המזהה שלו, הכינוי והסיבה);
+  - פניות אלינו ("לכתוב ל-Pety"): את אלה אנחנו קוראים, והן נמחקות לכל המאוחר אחרי 90 ימים;
+  - מתנות והודעות מאיתנו, וחסימה של מי שעובר על הכללים;
+  - סיכומים בלבד, בלי מזהים ובלי שמות: כמה מחוברים עכשיו, כמה שיחקו ביום, בשבוע ובחודש, כמה חדשים, קרבות, מתנות ותקלות.
+- **GitHub:** המשחק קורא משם אם יש גרסה חדשה (לא בגרסה מהחנות) ואיזו חתימה היא שלנו (`owner.json`, בכל הגרסאות). GitHub רואה את כתובת ה־IP שלך.
+- **אין** פרסומות, אין כלי מדידה (analytics) של חברות אחרות ואין מעקב אחרי אדם מסוים, אין חשבון עם סיסמה, ולא נאספים מייל, שם אמיתי או מיקום.
 
 המדיניות המלאה: [מדיניות הפרטיות](PRIVACY.md). איך משחקים יפה עם אחרים, ומה עושים אם מישהו מפריע: [כללים](RULES.md).
 
@@ -88,8 +92,12 @@ On a Mac there are no automatic updates: download each new version here and drag
   - find by name and number: the switch "People can find me by name and number" is off until you turn it on (the game recommends it, so that friends on other networks can find you). Only while it is on, the search list keeps your nickname and four digits (#), your player id and public keys, your card (nickname, pet, gold or not) and the time. Only someone who types your exact nickname and digits finds you, and they can only send a friend request. You can turn it off at any time, which deletes the entry; an entry not refreshed for 30 days is deleted. Choosing "nobody" deletes it too;
   - messages for a friend who is offline: end-to-end encrypted, kept for up to 7 days, deleted once delivered;
   - "Nearby": your IP address is turned into a value that can't be turned back into it, held in memory only;
-  - fight rooms between friends, and reports you send about a player (their id and the reason).
-- **No** ads, no analytics, no account with a password; no email, real name or location is collected.
+  - fight rooms between friends, and reports you send about a player (their id, nickname and the reason);
+  - what you write to us ("Write to Pety"): we do read this, and it is deleted after 90 days at the latest;
+  - gifts and messages from us, and a block for a player who breaks the rules;
+  - totals only, without ids or names: how many are connected now, how many played today, this week and this month, how many are new, fights, gifts and problems.
+- **GitHub:** the game reads from it whether there is a new version (not in the Store version) and which signature is ours (`owner.json`, in every version). GitHub sees your IP address.
+- **No** ads, no analytics tools from other companies and no following of a particular person, no account with a password; no email, real name or location is collected.
 
 The full policy: [privacy policy](PRIVACY.md). Playing nicely with others, and what to do if someone bothers you: [rules](RULES.md).
 
