@@ -27,17 +27,22 @@ Pety הוא משחק חיות מחמד לשולחן העבודה. רוב המש�
 - **רשימת החברים ורשימת החסומים**, כמזהים בלבד. **בקשות חברות ותשובות שעוד לא הגיעו** נשמרות עם הכרטיס של מי ששלח אותן.
 - **חיפוש לפי שם ומספר.** המתג "אפשר למצוא אותי לפי שם ומספר" כבוי עד שמדליקים אותו. המשחק ממליץ להדליק, כדי שחברים מרשתות אחרות יוכלו למצוא אותך. רק כשהמתג דולק, השרת שומר ברשימת החיפוש את הכינוי ואת ארבע הספרות שלך (#), את מזהה השחקן ומפתחות ההצפנה הציבוריים, את הכרטיס (הכינוי, החיה שבחרת והאם היא בזהב) ואת הזמן שבו הרשומה נוספה ורועננה. רק מי שמקליד בדיוק את הכינוי והספרות מקבל את הכרטיס, וכל מה שאפשר לעשות איתו זה לשלוח בקשת חברות. מי שבחר כבר בגרסה 1.4.0 נשאר עם הבחירה שלו. אפשר להדליק ולכבות אותו בכל רגע (במסך הפתיחה, בפרופיל או ב"מי רואה אותי"). כיבוי מוחק את הרשומה (בלי חיבור לשרת: בחיבור הבא), וגם רשומה שלא רועננה 30 ימים נמחקת מעצמה. גם בחירה ב"אף אחד" מוחקת אותה. כשחוזרים מ"אף אחד" והמתג דולק, היא חוזרת. מי שחסמת לא מוצא אותך.
 - **הודעות לחבר שלא מחובר.** הן נשמרות במעטפה מוצפנת מקצה לקצה שהשרת לא יכול לקרוא, עד 7 ימים, ונמחקות ברגע שהן נמסרות.
-- **דיווחים ששלחת על שחקן**: המזהה שלו והסיבה, כדי שנוכל לטפל בהם.
-- **מונים יומיים** שמגבילים את הקצב (למשל של בקשות חברות וחיפושים), כדי למנוע הצפה.
+- **דיווחים ששלחת על שחקן**: המזהה שלו, הכינוי שלו והסיבה, כדי שנוכל לטפל בהם. ברשימה שאנחנו עוברים עליה לא כתוב מי דיווח; הדיווח עצמו נשמר גם בשורה הפרטית של מי ששלח אותו.
+- **פניות אלינו.** מה שכותבים ב"לכתוב ל-Pety" נשמר עם מזהה השחקן, הכינוי, נושא הפנייה, גרסת המשחק והזמן. **את זה אנחנו קוראים**, בניגוד להודעות לחברים, אז לא כותבים שם טלפון, כתובת או בית ספר. פנייה נמחקת אחרי שטיפלנו בה, ולכל המאוחר אחרי 90 ימים.
+- **מתנות והודעות מאיתנו.** מתנה מחכה בשרת עד שהמשחק מקבל אותה או עד שהזמן שלה נגמר. ברשימת המתנות ששלחנו כתוב למי (מזהה), מה, מתי ואם התקבלה, והיא נשמרת עד 90 ימים אחרי שהזמן של המתנה נגמר. במתנה לכולם נספר רק כמה קיבלו; אצל כל שחקן נשמר שהוא כבר קיבל אותה.
+- **חסימה.** מי שעובר על הכללים יכול להיחסם. נשמרים המזהה, הכינוי, הסיבה, התאריך ועד מתי, עד שהחסימה מוסרת או נגמרת. גם אחרי בקשת מחיקה נשארים המזהה, הסיבה ועד מתי, כדי שהחסימה תמשיך לעבוד.
+- **סיכומים בלבד.** השרת סופר כמה שחקנים מחוברים עכשיו, כמה שיחקו ביום, בשבוע ובחודש, כמה חדשים, כמה קרבות וכמה מתנות. הוא סופר גם כמה תקלות היו, לפי סוג (מרשימה קבועה), גרסה ו־Windows או Mac. בסיכומים אין מזהים, כינויים או כתובות, ואי אפשר לדעת מהם מי שיחק. כדי שאף אחד לא ייספר פעמיים, בשורה הפרטית של כל שחקן בשרת כתובים היום, השבוע והחודש האחרונים שבהם הוא נספר.
+- **מונים יומיים** שמגבילים את הקצב (למשל של בקשות חברות, חיפושים ופניות אלינו), כדי למנוע הצפה.
 
 **כתובת IP**
 השרת משתמש בכתובת ה־IP רק כדי לדעת מי משחק מאותה רשת, בשביל "קרובים אליי" ובשביל הגבלת מספר החיפושים מכל רשת. היא הופכת לערך שאי אפשר לשחזר ממנו את הכתובת, נשמרת בזיכרון בלבד, לא נכתבת לאחסון ולא מוצגת לשחקנים. "קרובים אליי" מראה רק שחקנים שבחרו "כולם", וברירת המחדל היא "רק חברים".
 
 **מה לא נאסף**
-אין פרסומות ואין כלי מדידה (analytics). אין חשבון עם סיסמה, ולא נאספים מייל, שם אמיתי או מיקום. לא מוכרים מידע. Cloudflare מפעילה את השרת עבורנו.
+אין פרסומות. אין כלי מדידה (analytics) של חברות אחרות, ואין מעקב אחרי מה שאדם מסוים עושה במשחק: סופרים רק את הסיכומים שכתובים למעלה. אין חשבון עם סיסמה, ולא נאספים מייל, שם אמיתי או מיקום. לא מוכרים מידע. Cloudflare מפעילה את השרת עבורנו.
 
 **בדיקת גרסה חדשה**
 המשחק שהותקן מקובץ בודק ב־GitHub, זמן קצר אחרי שהוא נפתח ופעם ביום, אם יש גרסה חדשה. כמו בכל כניסה לאתר, GitHub רואה את כתובת ה־IP שלך. שום מידע מהמשחק לא נשלח. את הגרסה מה־Microsoft Store מעדכנת החנות.
+בכל הגרסאות, גם מהחנות, המשחק קורא מ־GitHub, אחרי שהוא נפתח ופעם ביום, קובץ קטן (`owner.json`) שאומר איזו חתימה היא שלנו, כדי שאף אחד אחר לא יוכל לשלוח מתנות בשמנו. גם כאן GitHub רואה רק את כתובת ה־IP.
 
 **מצב מפתח (Claude Code)**
 במצב מפתח המשחק קורא קובץ אירועים על המחשב שלך (`%USERPROFILE%\.pety\dev-events.jsonl`). Claude Code כותב לשם מה שהוא מוסר ל־hooks, וזה כולל את מה שכתבת לו ואת התשובה האחרונה שלו. הקובץ נשאר במחשב שלך, המשחק מרוקן אותו כשהוא עובר 1MB, ושום דבר ממנו לא נשלח החוצה. אם בחרת להוסיף את ה־hooks, נוספות שורות לקובץ ההגדרות של Claude Code במחשב שלך, ואפשר להסיר אותן בלחיצה.
@@ -73,17 +78,22 @@ The game connects to the server only after you pick a name for friends (on the f
 - **Your friend list and blocked list**, as ids only. **Friend requests and answers that haven't arrived yet** are kept with the card of whoever sent them.
 - **Find by name and number.** The switch "People can find me by name and number" is off until you turn it on. The game recommends turning it on, so that friends on other networks can find you. Only while it is on, the server keeps in its search list your nickname and your four digits (#), your player id and public encryption keys, your card (nickname, chosen pet and whether it is gold) and the time the entry was added and last refreshed. Only someone who types your exact nickname and digits gets the card, and all they can do with it is send a friend request. A choice already made in version 1.4.0 is kept. You can turn it on or off at any time (on the first-run screen, in your profile or under "Who sees me"). Turning it off deletes the entry (without a connection to the server: the next time the game connects), and an entry that isn't refreshed for 30 days is deleted by itself. Choosing "nobody" deletes it too. If you come back from "nobody" with the switch on, it is added again. Players you blocked don't find you.
 - **Messages for a friend who is offline.** They are kept as end-to-end encrypted envelopes the server cannot read, for up to 7 days, and deleted as soon as they are delivered.
-- **Reports you send about a player**: their id and the reason, so they can be reviewed.
-- **Daily counters** that limit how fast friend requests and searches can be sent, to prevent flooding.
+- **Reports you send about a player**: their id, their nickname and the reason, so they can be reviewed. The list we go through doesn't say who reported; the report itself is also kept in the private record of whoever sent it.
+- **What you write to us.** What you send with "Write to Pety" is kept with your player id, nickname, the subject, the game's version and the time. **We do read this**, unlike messages to friends, so don't write a phone number, address or school there. It is deleted once it has been dealt with, and after 90 days at the latest.
+- **Gifts and messages from us.** A gift waits on the server until the game receives it or its time ends. Our list of sent gifts says to whom (an id), what, when and whether it was received, and is kept for up to 90 days after the gift's time ends. For a gift to everyone only the number of players who received it is counted; each player's own record notes that they already have it.
+- **Blocks.** A player who breaks the rules can be blocked. We keep the id, nickname, reason, date and end date until the block is lifted or ends. After a deletion request the id, reason and end date stay too, so that the block keeps working.
+- **Totals only.** The server counts how many players are connected now, how many played today, this week and this month, how many are new, and how many fights and gifts there were. It also counts problems by kind (from a fixed list), version and Windows or Mac. The totals hold no ids, nicknames or addresses, and nobody can tell from them who played. So that nobody is counted twice, each player's own record on the server notes the last day, week and month they were counted in.
+- **Daily counters** that limit how fast friend requests, searches and messages to us can be sent, to prevent flooding.
 
 **IP address**
 The server uses your IP address only to tell which players are on the same network, for "Nearby" and to limit the number of searches from each network. It is turned into a value that can't be turned back into the address. That value is held in memory only, never written to storage and never shown to players. "Nearby" lists only players who chose "everyone"; the default is "friends only".
 
 **Not collected**
-There are no ads and no analytics, and no account with a password. No email, real name or location is collected. Nothing is sold. Cloudflare runs the server for us.
+There are no ads. There are no analytics tools from other companies, and nobody follows what a particular person does in the game: only the totals described above are counted. There is no account with a password. No email, real name or location is collected. Nothing is sold. Cloudflare runs the server for us.
 
 **Checking for a new version**
 The game installed from a file asks GitHub, a little after it starts and once a day, whether there is a new version. As with any website visit, GitHub sees your IP address. No information from the game is sent. The Microsoft Store version is updated by the Store.
+Every version, the Store's too, also reads a small file from GitHub (`owner.json`) after it starts and once a day. It says which signature is ours, so that nobody else can send gifts in our name. Here too GitHub sees only your IP address.
 
 **Developer mode (Claude Code)**
 In developer mode the game reads an events file on your computer (`%USERPROFILE%\.pety\dev-events.jsonl`). Claude Code writes there what it hands to its hooks, which includes what you wrote to it and its last answer. The file stays on your computer, the game empties it when it passes 1 MB, and nothing from it is sent anywhere. If you choose to add the hooks, lines are added to Claude Code's settings file on your computer, and you can remove them with one click.
