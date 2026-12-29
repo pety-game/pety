@@ -11,6 +11,9 @@
 Pety הוא משחק חיות מחמד לשולחן העבודה, ל־Windows ול־Mac: אוספים חיות, והן נלחמות בזירה.
 
 ### הורדה והתקנה ב־Windows
+**הדרך הקלה:** [Pety בחנות של מיקרוסופט](https://apps.microsoft.com/detail/9NJ8VDM53GSL). בחינם, ו־Windows מעדכן אותו לבד.
+
+אפשר גם להתקין מקובץ:
 1. נכנסים ל־**Releases** (בצד ימין של העמוד), לגרסה העליונה (Latest).
 2. מורידים את הקובץ `Pety-Setup-<גרסה>.exe`.
 3. לחיצה כפולה על הקובץ. ההתקנה היא למשתמש שלך בלבד ולא מבקשת הרשאות מנהל.
@@ -62,6 +65,9 @@ Pety מתעדכן לבד: כשיוצאת גרסה חדשה הוא מוריד א�
 Pety is a desktop pet game for Windows and Mac: collect pets, and they fight in the arena.
 
 ### Download and install on Windows
+**The easy way:** [Pety in the Microsoft Store](https://apps.microsoft.com/detail/9NJ8VDM53GSL). It is free, and Windows keeps it up to date.
+
+Or install it from a file:
 1. Open **Releases** (on the right of this page) and pick the top one (Latest).
 2. Download `Pety-Setup-<version>.exe`.
 3. Double-click it. It installs for your Windows user only and asks for no admin rights.
