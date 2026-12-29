@@ -9,7 +9,7 @@
 <div dir="rtl">
 
 **מדיניות פרטיות – Pety**
-עודכן: 25.12.2026
+עודכן: 29.12.2026
 
 Pety הוא משחק חיות מחמד לשולחן העבודה. רוב המשחק רץ על המחשב שלך בלבד.
 
@@ -31,14 +31,15 @@ Pety הוא משחק חיות מחמד לשולחן העבודה. רוב המש�
 - **פניות אלינו.** מה שכותבים ב"לכתוב ל-Pety" נשמר עם מזהה השחקן, הכינוי, נושא הפנייה, גרסת המשחק והזמן. **את זה אנחנו קוראים**, בניגוד להודעות לחברים, אז לא כותבים שם טלפון, כתובת או בית ספר. פנייה נמחקת אחרי שטיפלנו בה, ולכל המאוחר אחרי 90 ימים.
 - **מתנות והודעות מאיתנו.** מתנה מחכה בשרת עד שפותחים אותה במשחק או עד שהזמן שלה נגמר. ברשימת המתנות ששלחנו כתוב למי (מזהה), מה, מתי ואם נפתחה, והיא נשמרת עד 90 ימים אחרי שהזמן של המתנה נגמר. במתנה לכולם נספר רק כמה פתחו; אצל כל שחקן נשמר שהוא כבר פתח אותה. כדי שמתנה לכולם תגיע מיד, השרת מחזיק רשימה של החיבורים שפתוחים עכשיו: קוד פנימי לכל חיבור, בלי כינוי ובלי כתובת. הקוד נמחק כשהחיבור נסגר, ואם הוא נקטע, מפסיקים להשתמש בו תוך שעות והוא נמחק כשנשלחת המתנה הבאה לכולם.
 - **חסימה.** מי שעובר על הכללים יכול להיחסם. נשמרים המזהה, הכינוי, הסיבה, התאריך ועד מתי, עד שהחסימה מוסרת או נגמרת. גם אחרי בקשת מחיקה נשארים המזהה, הסיבה ועד מתי, כדי שהחסימה תמשיך לעבוד.
-- **סיכומים בלבד.** השרת סופר כמה שחקנים מחוברים עכשיו, כמה שיחקו ביום, בשבוע ובחודש, כמה חדשים, כמה קרבות וכמה מתנות. הוא סופר גם כמה תקלות היו, לפי סוג (מרשימה קבועה), גרסה ו־Windows או Mac. בסיכומים אין מזהים, כינויים או כתובות, ואי אפשר לדעת מהם מי שיחק. כדי שאף אחד לא ייספר פעמיים, בשורה הפרטית של כל שחקן בשרת כתובים היום, השבוע והחודש האחרונים שבהם הוא נספר.
+- **רשימת השחקנים.** כדי שנוכל לשלוח מתנה או לעזור גם למי שלא כתב לנו, אנחנו רואים רשימה של מי שהתחבר לשרת: מזהה השחקן והספרות שלו (#), הכינוי, החיה שבחר והאם היא בזהב, היום האחרון שבו התחבר (בלי שעה) והאם הוא מחובר עכשיו. רק אנחנו רואים אותה, לא שחקנים אחרים, והיא קיימת גם כשהמתג של החיפוש כבוי. מי שלא התחבר 90 ימים נמחק ממנה, וגם מי שביקש שנמחק אותו.
+- **סיכומים.** השרת סופר כמה שחקנים מחוברים עכשיו, כמה שיחקו ביום, בשבוע ובחודש, כמה חדשים, כמה קרבות וכמה מתנות. הוא סופר גם כמה תקלות היו, לפי סוג (מרשימה קבועה), גרסה ו־Windows או Mac. בסיכומים אין מזהים, כינויים או כתובות, ואי אפשר לדעת מהם מי שיחק. כדי שאף אחד לא ייספר פעמיים, בשורה הפרטית של כל שחקן בשרת כתובים היום, השבוע והחודש האחרונים שבהם הוא נספר.
 - **מונים יומיים** שמגבילים את הקצב (למשל של בקשות חברות, חיפושים ופניות אלינו), כדי למנוע הצפה.
 
 **כתובת IP**
 השרת משתמש בכתובת ה־IP רק כדי לדעת מי משחק מאותה רשת, בשביל "קרובים אליי" ובשביל הגבלת מספר החיפושים מכל רשת. היא הופכת לערך שאי אפשר לשחזר ממנו את הכתובת, נשמרת בזיכרון בלבד, לא נכתבת לאחסון ולא מוצגת לשחקנים. "קרובים אליי" מראה רק שחקנים שבחרו "כולם", וברירת המחדל היא "רק חברים".
 
 **מה לא נאסף**
-אין פרסומות. אין כלי מדידה (analytics) של חברות אחרות, ואין מעקב אחרי מה שאדם מסוים עושה במשחק: סופרים רק את הסיכומים שכתובים למעלה. אין חשבון עם סיסמה, ולא נאספים מייל, שם אמיתי או מיקום. לא מוכרים מידע. Cloudflare מפעילה את השרת עבורנו.
+אין פרסומות. אין כלי מדידה (analytics) של חברות אחרות, ואין מעקב אחרי מה שאדם מסוים עושה במשחק: יש רק את הסיכומים ואת רשימת השחקנים שכתובים למעלה. אין חשבון עם סיסמה, ולא נאספים מייל, שם אמיתי או מיקום. לא מוכרים מידע. Cloudflare מפעילה את השרת עבורנו.
 
 **בדיקת גרסה חדשה**
 המשחק שהותקן מקובץ בודק ב־GitHub, זמן קצר אחרי שהוא נפתח ופעם ביום, אם יש גרסה חדשה. כמו בכל כניסה לאתר, GitHub רואה את כתובת ה־IP שלך. שום מידע מהמשחק לא נשלח. את הגרסה מה־Microsoft Store מעדכנת החנות.
@@ -60,7 +61,7 @@ Pety הוא משחק חיות מחמד לשולחן העבודה. רוב המש�
 ## English
 
 **Privacy policy – Pety**
-Last updated: 22 December 2026
+Last updated: 29 December 2026
 
 Pety is a desktop pet game. Most of it runs only on your computer.
 
@@ -82,14 +83,15 @@ The game connects to the server only after you pick a name for friends (on the f
 - **What you write to us.** What you send with "Write to Pety" is kept with your player id, nickname, the subject, the game's version and the time. **We do read this**, unlike messages to friends, so don't write a phone number, address or school there. It is deleted once it has been dealt with, and after 90 days at the latest.
 - **Gifts and messages from us.** A gift waits on the server until the player opens it or its time ends. Our list of sent gifts says to whom (an id), what, when and whether it was opened, and is kept for up to 90 days after the gift's time ends. For a gift to everyone only the number of players who opened it is counted; each player's own record notes that they already opened it. So that a gift to everyone arrives at once, the server holds a list of the connections that are open now: an internal code for each, without a nickname or an address. The code is deleted when the connection closes; if the connection was cut off, it stops being used within hours and is deleted when the next gift to everyone is sent.
 - **Blocks.** A player who breaks the rules can be blocked. We keep the id, nickname, reason, date and end date until the block is lifted or ends. After a deletion request the id, reason and end date stay too, so that the block keeps working.
-- **Totals only.** The server counts how many players are connected now, how many played today, this week and this month, how many are new, and how many fights and gifts there were. It also counts problems by kind (from a fixed list), version and Windows or Mac. The totals hold no ids, nicknames or addresses, and nobody can tell from them who played. So that nobody is counted twice, each player's own record on the server notes the last day, week and month they were counted in.
+- **The list of players.** So that we can send a gift or help someone who didn't write to us, we see a list of who connected to the server: the player id and its digits (#), nickname, chosen pet and whether it is gold, the last day they connected (without the hour) and whether they are connected now. Only we see it, not other players, and it exists also when the search switch is off. Players who haven't connected for 90 days are deleted from it, and so are those who ask us to delete them.
+- **Totals.** The server counts how many players are connected now, how many played today, this week and this month, how many are new, and how many fights and gifts there were. It also counts problems by kind (from a fixed list), version and Windows or Mac. The totals hold no ids, nicknames or addresses, and nobody can tell from them who played. So that nobody is counted twice, each player's own record on the server notes the last day, week and month they were counted in.
 - **Daily counters** that limit how fast friend requests, searches and messages to us can be sent, to prevent flooding.
 
 **IP address**
 The server uses your IP address only to tell which players are on the same network, for "Nearby" and to limit the number of searches from each network. It is turned into a value that can't be turned back into the address. That value is held in memory only, never written to storage and never shown to players. "Nearby" lists only players who chose "everyone"; the default is "friends only".
 
 **Not collected**
-There are no ads. There are no analytics tools from other companies, and nobody follows what a particular person does in the game: only the totals described above are counted. There is no account with a password. No email, real name or location is collected. Nothing is sold. Cloudflare runs the server for us.
+There are no ads. There are no analytics tools from other companies, and nobody follows what a particular person does in the game: there are only the totals and the list of players described above. There is no account with a password. No email, real name or location is collected. Nothing is sold. Cloudflare runs the server for us.
 
 **Checking for a new version**
 The game installed from a file asks GitHub, a little after it starts and once a day, whether there is a new version. As with any website visit, GitHub sees your IP address. No information from the game is sent. The Microsoft Store version is updated by the Store.
